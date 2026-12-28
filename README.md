@@ -84,3 +84,42 @@ On Windows:
 ```bash
 program_name.exe
 ```
+
+
+For programs using mathematical functions from `math.h`, link the math library when required:
+
+```bash
+gcc program_name.c -o program_name -lm
+```
+
+## Learning Approach
+
+Each assignment is an opportunity to:
+
+1. Understand the problem statement.
+2. Develop the program logic.
+3. Implement the solution in C.
+4. Compile and execute the program.
+5. Test the output with different inputs.
+6. Improve the implementation when necessary.
+
+## Future Improvements
+
+- Organize assignments with consistent naming conventions.
+- Add explanations for important programming concepts.
+- Document sample inputs and outputs.
+- Include meaningful test cases.
+- Improve code readability and maintainability.
+- Expand the collection with additional C programming exercises.
+
+## Author
+
+**Sarthak Gurav**
+
+- GitHub: [@sarthakgurav13](https://github.com/sarthakgurav13)
+- LinkedIn: [Sarthak Gurav](https://www.linkedin.com/in/sarthakgurav)
+- Portfolio: [sarthakgurav13.github.io](https://sarthakgurav13.github.io)
+
+## License
+
+This repository is licensed under the MIT License. See [LICENSE](LICENSE) for details.
